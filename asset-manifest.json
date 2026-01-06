@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sui-folio/static/css/main.3f104b82.css",
+    "main.js": "/sui-folio/static/js/main.60ce01da.js",
+    "static/js/453.20359781.chunk.js": "/sui-folio/static/js/453.20359781.chunk.js",
+    "index.html": "/sui-folio/index.html",
+    "main.3f104b82.css.map": "/sui-folio/static/css/main.3f104b82.css.map",
+    "main.60ce01da.js.map": "/sui-folio/static/js/main.60ce01da.js.map",
+    "453.20359781.chunk.js.map": "/sui-folio/static/js/453.20359781.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f104b82.css",
+    "static/js/main.60ce01da.js"
+  ]
+}
